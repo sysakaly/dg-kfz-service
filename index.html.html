@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>D&G KFZ SERVICE – Kfz-Werkstatt in Groß-Umstadt</title>
+<meta name="description" content="D&G KFZ SERVICE in Groß-Umstadt: Wartung, Reifenservice, Klimaservice, Smart-Repair, Abschleppdienst und Hol- und Bringservice. Faire Preise, persönliche Beratung.">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@0.453.0/dist/umd/lucide.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { graphite: '#111827', accent: '#EA580C', accentdark: '#C2410C' },
+  fontFamily: { display: ['"Barlow Condensed"', 'Arial Narrow', 'sans-serif'], sans: ['Barlow', 'system-ui', 'sans-serif'] }
+}}};
+</script>
+<style>
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+  body { font-family: 'Barlow', system-ui, sans-serif; }
+  .hero-bg {
+    background:
+      repeating-linear-gradient(135deg, rgba(255,255,255,.035) 0 2px, transparent 2px 18px),
+      linear-gradient(160deg, #111827 0%, #1f2937 100%);
+  }
+  .stripe { height: 6px; background: repeating-linear-gradient(135deg, #EA580C 0 14px, #111827 14px 28px); }
+  a:focus-visible, button:focus-visible { outline: 3px solid #EA580C; outline-offset: 2px; }
+  dialog::backdrop { background: rgba(17,24,39,.7); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body class="bg-white text-graphite antialiased">
+
+<!-- Header -->
+<header class="sticky top-0 z-40 bg-graphite text-white shadow-lg">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="#top" class="font-display text-2xl font-bold tracking-wide">D&amp;G <span class="text-accent">KFZ SERVICE</span></a>
+    <nav class="hidden lg:flex items-center gap-8 text-sm font-medium" aria-label="Hauptmenü">
+      <a href="#leistungen" class="hover:text-accent">Leistungen</a>
+      <a href="#vorteile" class="hover:text-accent">Vorteile</a>
+      <a href="#bewertungen" class="hover:text-accent">Bewertungen</a>
+      <a href="#kontakt" class="hover:text-accent">Kontakt</a>
+    </nav>
+    <a href="https://wa.me/4915757334089" target="_blank" rel="noopener" class="hidden lg:inline-flex items-center gap-2 bg-accent hover:bg-accentdark px-5 py-2.5 rounded-lg font-semibold text-sm">
+      <i data-lucide="message-circle" class="w-4 h-4"></i> Termin per WhatsApp
+    </a>
+    <button id="menuBtn" class="lg:hidden p-2 -mr-2" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobileMenu">
+      <i data-lucide="menu" class="w-7 h-7"></i>
+    </button>
+  </div>
+  <div id="mobileMenu" class="hidden lg:hidden border-t border-white/10 bg-graphite">
+    <nav class="max-w-6xl mx-auto px-4 py-3 flex flex-col" aria-label="Mobiles Menü">
+      <a href="#leistungen" class="mlink py-4 text-lg border-b border-white/10">Leistungen</a>
+      <a href="#vorteile" class="mlink py-4 text-lg border-b border-white/10">Vorteile</a>
+      <a href="#bewertungen" class="mlink py-4 text-lg border-b border-white/10">Bewertungen</a>
+      <a href="#kontakt" class="mlink py-4 text-lg border-b border-white/10">Kontakt</a>
+      <a href="https://wa.me/4915757334089" target="_blank" rel="noopener" class="my-4 flex items-center justify-center gap-2 bg-accent py-4 rounded-lg font-semibold text-lg">
+        <i data-lucide="message-circle" class="w-5 h-5"></i> Termin per WhatsApp
+      </a>
+    </nav>
+  </div>
+  <div class="stripe"></div>
+</header>
+
+<main id="top">
+<!-- Hero -->
+<section class="hero-bg text-white">
+  <div class="max-w-6xl mx-auto px-4 py-16 sm:py-24 lg:py-32">
+    <p class="inline-flex items-center gap-2 text-sm font-medium bg-white/10 rounded-full px-4 py-1.5 mb-6">
+      <i data-lucide="map-pin" class="w-4 h-4 text-accent"></i> Bahnhofstraße 88 · Groß-Umstadt
+    </p>
+    <h1 class="font-display font-bold text-5xl sm:text-6xl lg:text-7xl leading-[1.02] max-w-3xl">Ihr zuverlässiger Kfz-Service in Groß-Umstadt</h1>
+    <p class="mt-6 text-lg sm:text-xl text-gray-300 max-w-2xl leading-relaxed">
+      Ehrliche Preise, persönliche Beratung und ein kompletter Service für Ihr Fahrzeug – vom Reifenwechsel und der Inspektion bis zur Fahrzeugaufbereitung und zum Abschleppdienst.
+    </p>
+    <div class="mt-10 flex flex-col sm:flex-row gap-4 max-w-xl">
+      <a href="https://wa.me/4915757334089" target="_blank" rel="noopener" class="flex-1 inline-flex items-center justify-center gap-2 bg-accent hover:bg-accentdark px-6 py-4 rounded-lg font-semibold text-lg">
+        <i data-lucide="message-circle" class="w-5 h-5"></i> WhatsApp schreiben
+      </a>
+      <a href="tel:+4915757334089" class="flex-1 inline-flex items-center justify-center gap-2 border-2 border-white/80 hover:bg-white hover:text-graphite px-6 py-4 rounded-lg font-semibold text-lg">
+        <i data-lucide="phone" class="w-5 h-5"></i> Anrufen: 01575 7334089
+      </a>
+    </div>
+    <p class="mt-6 text-sm text-gray-400 flex items-center gap-2"><i data-lucide="clock" class="w-4 h-4"></i> Montag – Samstag: 09:00 – 17:00 Uhr</p>
+  </div>
+</section>
+
+<!-- Leistungen -->
+<section id="leistungen" class="bg-gray-100 py-16 sm:py-24">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="font-display font-bold text-4xl sm:text-5xl">Unsere Leistungen</h2>
+    <p class="mt-3 text-gray-600 max-w-2xl text-lg">Alles rund ums Auto an einem Ort – sauber ausgeführt und transparent abgerechnet.</p>
+    <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <article class="bg-white rounded-xl p-6 border border-gray-200">
+        <div class="w-12 h-12 rounded-lg bg-graphite text-white grid place-items-center mb-4"><i data-lucide="wrench" class="w-6 h-6"></i></div>
+        <h3 class="font-display text-2xl font-semibold leading-tight">Wartung &amp; Reparaturen</h3>
+        <p class="mt-2 text-gray-600">Regelmäßige Inspektion und fachgerechte Reparatur für Fahrzeuge aller Marken.</p>
+      </article>
+      <article class="bg-white rounded-xl p-6 border border-gray-200">
+        <div class="w-12 h-12 rounded-lg bg-graphite text-white grid place-items-center mb-4"><i data-lucide="disc-3" class="w-6 h-6"></i></div>
+        <h3 class="font-display text-2xl font-semibold leading-tight">Reifenservice &amp; Einlagerung</h3>
+        <p class="mt-2 text-gray-600">Reifenmontage, Auswuchten und sichere Einlagerung Ihrer Räder zwischen den Saisons.</p>
+      </article>
+      <article class="bg-white rounded-xl p-6 border border-gray-200">
+        <div class="w-12 h-12 rounded-lg bg-graphite text-white grid place-items-center mb-4"><i data-lucide="snowflake" class="w-6 h-6"></i></div>
+        <h3 class="font-display text-2xl font-semibold leading-tight">Klimaservice</h3>
+        <p class="mt-2 text-gray-600">Wartung und Befüllung Ihrer Klimaanlage für kühle Luft im Sommer und klare Sicht im Winter.</p>
+      </article>
+      <article class="bg-white rounded-xl p-6 border border-gray-200">
+        <div class="w-12 h-12 rounded-lg bg-graphite text-white grid place-items-center mb-4"><i data-lucide="sparkles" class="w-6 h-6"></i></div>
+        <h3 class="font-display text-2xl font-semibold leading-tight">Fahrzeugpflege &amp; Aufbereitung</h3>
+        <p class="mt-2 text-gray-600">Professionelle Innen- und Außenreinigung, Politur und Pflege für ein Auto wie neu.</p>
+      </article>
+      <article class="bg-white rounded-xl p-6 border border-gray-200">
+        <div class="w-12 h-12 rounded-lg bg-graphite text-white grid place-items-center mb-4"><i data-lucide="paintbrush" class="w-6 h-6"></i></div>
+        <h3 class="font-display text-2xl font-semibold leading-tight">Smart-Repair</h3>
+        <p class="mt-2 text-gray-600">Lokale Reparatur von Dellen, Kratzern und Steinschlägen – schnell und günstig.</p>
+      </article>
+      <article class="bg-white rounded-xl p-6 border border-gray-200">
+        <div class="w-12 h-12 rounded-lg bg-graphite text-white grid place-items-center mb-4"><i data-lucide="shield-check" class="w-6 h-6"></i></div>
+        <h3 class="font-display text-2xl font-semibold leading-tight">Entrostung &amp; Hohlraumversiegelung</h3>
+        <p class="mt-2 text-gray-600">Rost wird entfernt, Hohlräume werden dauerhaft gegen neue Korrosion geschützt.</p>
+      </article>
+      <article class="bg-white rounded-xl p-6 border border-gray-200">
+        <div class="w-12 h-12 rounded-lg bg-graphite text-white grid place-items-center mb-4"><i data-lucide="truck" class="w-6 h-6"></i></div>
+        <h3 class="font-display text-2xl font-semibold leading-tight">Abschleppdienst</h3>
+        <p class="mt-2 text-gray-600">Pannenhilfe und Abschleppservice, wenn Ihr Fahrzeug nicht mehr weiterfährt.</p>
+      </article>
+      <article class="bg-white rounded-xl p-6 border border-gray-200">
+        <div class="w-12 h-12 rounded-lg bg-graphite text-white grid place-items-center mb-4"><i data-lucide="key-round" class="w-6 h-6"></i></div>
+        <h3 class="font-display text-2xl font-semibold leading-tight">Hol- und Bringservice</h3>
+        <p class="mt-2 text-gray-600">Wir holen Ihr Auto ab und bringen es nach der Arbeit zurück – Sie sparen Zeit.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Vorteile -->
+<section id="vorteile" class="bg-graphite text-white py-16 sm:py-24">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="font-display font-bold text-4xl sm:text-5xl">Warum D&amp;G KFZ SERVICE</h2>
+    <div class="mt-10 grid gap-8 sm:grid-cols-2">
+      <div class="flex gap-4">
+        <div class="shrink-0 w-12 h-12 rounded-lg bg-accent grid place-items-center"><i data-lucide="badge-euro" class="w-6 h-6"></i></div>
+        <div><h3 class="font-display text-2xl font-semibold">Faire &amp; transparente Preise</h3><p class="mt-1 text-gray-300">Sie erhalten vorab einen klaren Kostenvoranschlag – ohne versteckte Aufschläge.</p></div>
+      </div>
+      <div class="flex gap-4">
+        <div class="shrink-0 w-12 h-12 rounded-lg bg-accent grid place-items-center"><i data-lucide="messages-square" class="w-6 h-6"></i></div>
+        <div><h3 class="font-display text-2xl font-semibold">Persönliche Beratung</h3><p class="mt-1 text-gray-300">Direkt vom Meister, verständlich erklärt und ohne unnötiges Fachchinesisch.</p></div>
+      </div>
+      <div class="flex gap-4">
+        <div class="shrink-0 w-12 h-12 rounded-lg bg-accent grid place-items-center"><i data-lucide="calendar-days" class="w-6 h-6"></i></div>
+        <div><h3 class="font-display text-2xl font-semibold">Auch samstags geöffnet</h3><p class="mt-1 text-gray-300">Wir sind Montag bis Samstag von 09:00 bis 17:00 Uhr für Sie da.</p></div>
+      </div>
+      <div class="flex gap-4">
+        <div class="shrink-0 w-12 h-12 rounded-lg bg-accent grid place-items-center"><i data-lucide="key-round" class="w-6 h-6"></i></div>
+        <div><h3 class="font-display text-2xl font-semibold">Hol- und Bringservice</h3><p class="mt-1 text-gray-300">Wir kümmern uns um den Transport – Sie behalten Ihren Tag für sich.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Bewertungen -->
+<section id="bewertungen" class="py-16 sm:py-24">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="font-display font-bold text-4xl sm:text-5xl">Kundenstimmen</h2>
+    <div class="mt-10 grid gap-5 md:grid-cols-3">
+      <figure class="bg-gray-100 rounded-xl p-6">
+        <div class="flex gap-1 text-accent" aria-label="5 von 5 Sternen"><i data-lucide="star" class="w-5 h-5 fill-current"></i><i data-lucide="star" class="w-5 h-5 fill-current"></i><i data-lucide="star" class="w-5 h-5 fill-current"></i><i data-lucide="star" class="w-5 h-5 fill-current"></i><i data-lucide="star" class="w-5 h-5 fill-current"></i></div>
+        <blockquote class="mt-4 text-lg leading-relaxed">„Endlich eine Werkstatt, die ehrlich ist. Der Preis lag genau beim Kostenvoranschlag, und alles wurde mir in Ruhe erklärt.“</blockquote>
+        <figcaption class="mt-4 font-semibold">Michael K.</figcaption>
+      </figure>
+      <figure class="bg-gray-100 rounded-xl p-6">
+        <div class="flex gap-1 text-accent" aria-label="5 von 5 Sternen"><i data-lucide="star" class="w-5 h-5 fill-current"></i><i data-lucide="star" class="w-5 h-5 fill-current"></i><i data-lucide="star" class="w-5 h-5 fill-current"></i><i data-lucide="star" class="w-5 h-5 fill-current"></i><i data-lucide="star" class="w-5 h-5 fill-current"></i></div>
+        <blockquote class="mt-4 text-lg leading-relaxed">„Sehr nette und persönliche Beratung. Man fühlt sich hier gut aufgehoben und bekommt keine unnötigen Reparaturen aufgeschwatzt.“</blockquote>
+        <figcaption class="mt-4 font-semibold">Sabine H.</figcaption>
+      </figure>
+      <figure class="bg-gray-100 rounded-xl p-6">
+        <div class="flex gap-1 text-accent" aria-label="5 von 5 Sternen"><i data-lucide="star" class="w-5 h-5 fill-current"></i><i data-lucide="star" class="w-5 h-5 fill-current"></i><i data-lucide="star" class="w-5 h-5 fill-current"></i><i data-lucide="star" class="w-5 h-5 fill-current"></i><i data-lucide="star" class="w-5 h-5 fill-current"></i></div>
+        <blockquote class="mt-4 text-lg leading-relaxed">„Mein Auto sah nach der Reparatur und Aufbereitung aus wie neu. Schnell, sauber und zuverlässig – absolut empfehlenswert!“</blockquote>
+        <figcaption class="mt-4 font-semibold">Thomas B.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- Kontakt -->
+<section id="kontakt" class="bg-gray-100 py-16 sm:py-24">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="font-display font-bold text-4xl sm:text-5xl">Kontakt &amp; Anfahrt</h2>
+    <div class="mt-10 grid gap-8 lg:grid-cols-2">
+      <div class="space-y-6">
+        <div class="flex gap-4"><i data-lucide="map-pin" class="w-6 h-6 text-accent shrink-0 mt-1"></i>
+          <address class="not-italic text-lg"><strong>D&amp;G KFZ SERVICE</strong><br>Bahnhofstraße 88<br>64823 Groß-Umstadt</address></div>
+        <div class="flex gap-4"><i data-lucide="clock" class="w-6 h-6 text-accent shrink-0 mt-1"></i>
+          <p class="text-lg"><strong>Öffnungszeiten</strong><br>Montag – Samstag: 09:00 – 17:00 Uhr</p></div>
+        <div class="flex flex-col sm:flex-row gap-4 pt-2">
+          <a href="tel:+4915757334089" class="flex-1 inline-flex items-center justify-center gap-2 bg-graphite hover:bg-black text-white px-6 py-4 rounded-lg font-semibold text-lg"><i data-lucide="phone" class="w-5 h-5"></i> Jetzt anrufen</a>
+          <a href="https://wa.me/4915757334089" target="_blank" rel="noopener" class="flex-1 inline-flex items-center justify-center gap-2 bg-accent hover:bg-accentdark text-white px-6 py-4 rounded-lg font-semibold text-lg"><i data-lucide="message-circle" class="w-5 h-5"></i> WhatsApp</a>
+        </div>
+        <a href="https://www.google.com/maps/dir/?api=1&destination=Bahnhofstra%C3%9Fe+88%2C+64823+Gro%C3%9F-Umstadt&hl=de" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 w-full border-2 border-graphite hover:bg-graphite hover:text-white px-6 py-4 rounded-lg font-semibold text-lg"><i data-lucide="navigation" class="w-5 h-5"></i> Route in Google Maps starten</a>
+      </div>
+      <div class="rounded-xl overflow-hidden border border-gray-300 min-h-[320px] h-80 lg:h-full bg-white">
+        <iframe title="Karte: D&G KFZ SERVICE, Bahnhofstraße 88, Groß-Umstadt" class="w-full h-full min-h-[320px] border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen
+          src="https://www.google.com/maps?q=Bahnhofstra%C3%9Fe+88%2C+64823+Gro%C3%9F-Umstadt&hl=de&z=16&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-graphite text-gray-300">
+  <div class="stripe"></div>
+  <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+    <p>© <span id="year">2025</span> D&amp;G KFZ SERVICE Groß-Umstadt</p>
+    <div class="flex gap-6">
+      <button type="button" data-open="impressum" class="underline underline-offset-4 hover:text-white py-2">Impressum</button>
+      <button type="button" data-open="datenschutz" class="underline underline-offset-4 hover:text-white py-2">Datenschutz</button>
+    </div>
+  </div>
+</footer>
+
+<!-- Mobile Sticky Bar -->
+<div class="lg:hidden fixed bottom-0 inset-x-0 z-30 grid grid-cols-2 bg-graphite border-t border-white/10">
+  <a href="tel:+4915757334089" class="flex items-center justify-center gap-2 py-3.5 text-white font-semibold"><i data-lucide="phone" class="w-5 h-5"></i> Anrufen</a>
+  <a href="https://wa.me/4915757334089" target="_blank" rel="noopener" class="flex items-center justify-center gap-2 py-3.5 bg-accent text-white font-semibold"><i data-lucide="message-circle" class="w-5 h-5"></i> WhatsApp</a>
+</div>
+<div class="h-14 lg:hidden bg-graphite"></div>
+
+<!-- Modals -->
+<dialog id="impressum" class="rounded-xl p-0 w-[92vw] max-w-xl max-h-[85vh] text-graphite">
+  <div class="p-6 sm:p-8">
+    <div class="flex items-start justify-between gap-4">
+      <h2 class="font-display text-3xl font-bold">Impressum</h2>
+      <button type="button" data-close class="p-2 -m-2" aria-label="Schließen"><i data-lucide="x" class="w-6 h-6"></i></button>
+    </div>
+    <div class="mt-4 space-y-4 text-gray-700 leading-relaxed">
+      <p class="text-sm font-semibold text-graphite">Angaben gemäß § 5 DDG</p>
+      <p><strong>D&amp;G KFZ SERVICE</strong><br>Inhaber: Waldemar Gonsior<br>Bahnhofstraße 88<br>64823 Groß-Umstadt</p>
+      <p><strong>Kontakt</strong><br>Tel: +49 1575 7334089</p>
+      <p class="bg-orange-50 border border-orange-200 rounded-lg p-3 text-sm">[Platzhalter: E-Mail &amp; Steuernummer / USt-IdNr. hier ergänzen]</p>
+      <p class="text-sm">Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV: Waldemar Gonsior, Anschrift wie oben.</p>
+    </div>
+    <button type="button" data-close class="mt-6 w-full bg-graphite text-white py-3 rounded-lg font-semibold">Schließen</button>
+  </div>
+</dialog>
+
+<dialog id="datenschutz" class="rounded-xl p-0 w-[92vw] max-w-xl max-h-[85vh] text-graphite">
+  <div class="p-6 sm:p-8">
+    <div class="flex items-start justify-between gap-4">
+      <h2 class="font-display text-3xl font-bold">Datenschutzerklärung</h2>
+      <button type="button" data-close class="p-2 -m-2" aria-label="Schließen"><i data-lucide="x" class="w-6 h-6"></i></button>
+    </div>
+    <div class="mt-4 space-y-4 text-gray-700 leading-relaxed text-sm sm:text-base">
+      <p><strong class="text-graphite">Verantwortlicher</strong><br>D&amp;G KFZ SERVICE, Inhaber: Waldemar Gonsior, Bahnhofstraße 88, 64823 Groß-Umstadt, Tel: +49 1575 7334089</p>
+      <p class="bg-orange-50 border border-orange-200 rounded-lg p-3 text-sm">[Platzhalter: E-Mail &amp; Steuernummer / USt-IdNr. hier ergänzen]</p>
+      <p><strong class="text-graphite">Kontaktaufnahme</strong><br>Wenn Sie uns per Telefon oder WhatsApp kontaktieren, verarbeiten wir Ihre Angaben zur Bearbeitung Ihrer Anfrage (Art. 6 Abs. 1 lit. b DSGVO).</p>
+      <p><strong class="text-graphite">Externe Dienste</strong><br>Diese Seite bindet Google Maps (Google Ireland Limited), Schriftarten von Google Fonts sowie Skripte über CDNs ein. Dabei kann Ihre IP-Adresse an die Anbieter übertragen werden. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO.</p>
+      <p><strong class="text-graphite">Ihre Rechte</strong><br>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie auf Beschwerde bei einer Datenschutzaufsichtsbehörde.</p>
+      <p class="text-xs text-gray-500">Hinweis: Dies ist eine Mustervorlage und ersetzt keine Rechtsberatung. Bitte vor Veröffentlichung rechtlich prüfen lassen.</p>
+    </div>
+    <button type="button" data-close class="mt-6 w-full bg-graphite text-white py-3 rounded-lg font-semibold">Schließen</button>
+  </div>
+</dialog>
+
+<script>
+  lucide.createIcons();
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const btn = document.getElementById('menuBtn'), menu = document.getElementById('mobileMenu');
+  function setMenu(open) {
+    menu.classList.toggle('hidden', !open);
+    btn.setAttribute('aria-expanded', open);
+    btn.setAttribute('aria-label', open ? 'Menü schließen' : 'Menü öffnen');
+    btn.innerHTML = '<i data-lucide="' + (open ? 'x' : 'menu') + '" class="w-7 h-7"></i>';
+    lucide.createIcons();
+  }
+  btn.addEventListener('click', () => setMenu(menu.classList.contains('hidden')));
+  document.querySelectorAll('.mlink').forEach(a => a.addEventListener('click', () => setMenu(false)));
+
+  document.querySelectorAll('[data-open]').forEach(b => b.addEventListener('click', () => document.getElementById(b.dataset.open).showModal()));
+  document.querySelectorAll('dialog').forEach(d => {
+    d.addEventListener('click', e => { if (e.target === d || e.target.closest('[data-close]')) d.close(); });
+  });
+</script>
+</body>
+</html>
